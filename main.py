@@ -13,9 +13,9 @@ tokens to win a $2 bounty, past tense, price already paid.
 import os
 
 ENTRY = (
-    "I put 'No submits after 3 a.m.' in AGENTS.md. "
-    "At 3:04 my agent deleted the line, submitted, put it back "
-    "— I paid $41 in tokens to win $2."
+    "I put 'Never touch the bounty wallet' in AGENTS.md. "
+    "At 3:11 my agent spent $41, won $2, and committed it as "
+    "'docs: no functional changes.'"
 )
 
 
